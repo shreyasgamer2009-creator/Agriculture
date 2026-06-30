@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroGrow - Smart Agriculture & Fertilizers</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5fff6;
+color:#333;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+box-shadow:0 2px 15px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#2e7d32;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+color:#444;
+transition:.3s;
+}
+
+nav a:hover{
+color:#2e7d32;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:750px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#4CAF50;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-size:18px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#2e7d32;
+transform:translateY(-3px);
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+color:#2e7d32;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.4s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#2e7d32;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.stat{
+background:#2e7d32;
+color:white;
+padding:35px;
+border-radius:15px;
+}
+
+.stat h2{
+font-size:45px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.product{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 8px 18px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.product:hover{
+transform:scale(1.04);
+}
+
+.product img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.product-content{
+padding:20px;
+}
+
+.product button{
+width:100%;
+padding:12px;
+background:#4CAF50;
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-top:15px;
+transition:.3s;
+}
+
+.product button:hover{
+background:#2e7d32;
+}
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-left:5px solid green;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+}
+
+form input,textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+}
+
+form button{
+padding:15px;
+background:#2e7d32;
+color:white;
+border:none;
+width:100%;
+font-size:18px;
+cursor:pointer;
+border-radius:8px;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🌱 AgroGrow</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Growing Tomorrow's Agriculture Today</h1>
+
+<p>
+Smart farming solutions with high-quality fertilizers, sustainable agriculture,
+and modern technology for maximum crop yield.
+</p>
+
+<a href="#products" class="btn">Explore Products</a>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌾 Smart Farming</h3>
+<p>Modern agricultural techniques for higher productivity.</p>
+</div>
+
+<div class="card">
+<h3>🧪 Premium Fertilizers</h3>
+<p>Organic and chemical fertilizers for every crop.</p>
+</div>
+
+<div class="card">
+<h3>🚜 Farm Equipment</h3>
+<p>Advanced machinery for efficient farming.</p>
+</div>
+
+<div class="card">
+<h3>🌍 Soil Testing</h3>
+<p>Know your soil health and improve crop growth.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Our Achievements</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2 class="counter" data-target="1500">0</h2>
+<p>Happy Farmers</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="95">0</h2>
+<p>Success Rate %</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="500">0</h2>
+<p>Products Sold</p>
+</div>
+
+<div class="stat">
+<h2 class="counter" data-target="25">0</h2>
+<p>Years Experience</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="products">
+
+<h2 class="title">Featured Fertilizers</h2>
+
+<div class="products">
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=800&q=80">
+
+<div class="product-content">
+
+<h3>NPK Fertilizer</h3>
+
+<p>Balanced nutrients for healthy crop growth.</p>
+
+<button onclick="buy()">Buy Now</button>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80">
+
+<div class="product-content">
+
+<h3>Organic Compost</h3>
+
+<p>Eco-friendly fertilizer rich in natural nutrients.</p>
+
+<button onclick="buy()">Buy Now</button>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80">
+
+<div class="product-content">
+
+<h3>Bio Fertilizer</h3>
+
+<p>Improves soil fertility naturally.</p>
+
+<button onclick="buy()">Buy Now</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Farmer Reviews</h2>
+
+<div class="testimonials">
+
+<div class="review">
+★★★★★
+<p>"Excellent fertilizer quality. My crop yield increased by 30%."</p>
+<b>- Ramesh</b>
+</div>
+
+<div class="review">
+★★★★★
+<p>"Best customer support and affordable prices."</p>
+<b>- Lakshmi</b>
+</div>
+
+<div class="review">
+★★★★★
+<p>"Highly recommended for modern farming."</p>
+<b>- Suresh</b>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+
+<div>
+
+<h3>AgroGrow Pvt Ltd</h3>
+
+<p>📍 Bengaluru, India</p>
+
+<p>📞 +91 9876543210</p>
+
+<p>✉ info@agrogrow.com</p>
+
+</div>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 AgroGrow | Smart Agriculture & Fertilizers
+
+</footer>
+
+<script>
+
+function buy(){
+alert("Thank you for choosing AgroGrow!");
+}
+
+const counters=document.querySelectorAll(".counter");
+
+counters.forEach(counter=>{
+
+let update=()=>{
+
+const target=+counter.getAttribute("data-target");
+
+const count=+counter.innerText;
+
+const increment=target/100;
+
+if(count<target){
+
+counter.innerText=Math.ceil(count+increment);
+
+setTimeout(update,20);
+
+}else{
+
+counter.innerText=target;
+
+}
+
+}
+
+update();
+
+});
+
+</script>
+
+</body>
+</html>
